@@ -1,5 +1,5 @@
 # cwings
-curl added to the Pterodactyl Panel Wings image for purposes of enabling an internal healthcheck
+curl added to the [Wings](https://github.com/pterodactyl/wings) image for purposes of enabling an internal healthcheck
 
 ### Supported Architectures
 | Architecture | Support Status |
@@ -17,23 +17,17 @@ curl added to the Pterodactyl Panel Wings image for purposes of enabling an inte
 
 ## Image names
 ### Latest (recommended)
-- v1.13.3
+- v1.13.4
   ```
-  ghcr.io/loki-101/cwings:v1.13.3
+  ghcr.io/loki-101/cwings:v1.13.4
   ```
 
 ### Old
-- v1.12.0
-  `ghcr.io/loki-101/cwings:v1.12.0`
-- v1.12.1
-  `ghcr.io/loki-101/cwings:v1.12.1`
-- v1.12.2
-  `ghcr.io/loki-101/cwings:v1.12.2`
-- v1.12.3
-  `ghcr.io/loki-101/cwings:v1.12.3`
 - v1.13.0
   `ghcr.io/loki-101/cwings:v1.13.0`
 - v1.13.1
   `ghcr.io/loki-101/cwings:v1.13.1`
 - v1.13.2
   `ghcr.io/loki-101/cwings:v1.13.2`
+- v1.13.3
+  `ghcr.io/loki-101/cwings:v1.13.3`
