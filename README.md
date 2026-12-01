@@ -17,9 +17,9 @@ curl added to the [Wings](https://github.com/pterodactyl/wings) image for purpos
 
 ## Image names
 ### Latest (recommended)
-- v1.13.4
+- v1.13.6
   ```
-  ghcr.io/loki-101/cwings:v1.13.4
+  ghcr.io/loki-101/cwings:v1.13.6
   ```
 
 ### Old
@@ -31,3 +31,7 @@ curl added to the [Wings](https://github.com/pterodactyl/wings) image for purpos
   `ghcr.io/loki-101/cwings:v1.13.2`
 - v1.13.3
   `ghcr.io/loki-101/cwings:v1.13.3`
+- v1.13.4
+  `ghcr.io/loki-101/cwings:v1.13.4`
+- v1.13.5
+  `ghcr.io/loki-101/cwings:v1.13.5`
